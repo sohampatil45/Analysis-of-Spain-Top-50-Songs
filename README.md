@@ -2,6 +2,24 @@
 
 End-to-end data engineering, lifecycle modeling, statistical EDA, executive reporting, and interactive **Streamlit** analytics dashboard built for **Atlantic Recording Corporation** (Unified Mentor analytics project).
 
+## Deliverables
+
+- **Interactive Dashboard:** `app.py` (6 analytical modules + sidebar filters)
+- **Full Research Paper:** [reports/Research_Paper.md](reports/Research_Paper.md)
+- **Executive Summary (Stakeholder Brief):** [reports/Executive_Summary.md](reports/Executive_Summary.md)
+- **Quantitative Audit JSON:** [reports/eda_metrics.json](reports/eda_metrics.json)
+
+## Key Performance Indicators (KPIs)
+
+| KPI Name | Value | Insight |
+| :--- | :---: | :--- |
+| **Average Days on Playlist** | **48.26 days** (Median: `13.0 d`) | Barbell survival: `41.22%` exit <=7d while `36.17%` survive >=30d |
+| **Entry-to-Peak Time** | **9.49 days** (Median: `0.0 d`) | `51.48%` of songs peak on Day 1 |
+| **Playlist Churn Rate** | **3.44% / day** (`1.72` entries/day) | Spikes to `6.74%` in Nov 2025; stabilizes at `2.00%–2.40%` in summer |
+| **Retention Stability Index** | **66.41 / 100** | Combines 30-day survival, daily retention, and rank stability |
+| **Explicit Content Lifecycle Score** | **96.26** (Parity = 100) | Explicit tracks (`45.94d`) perform at near-parity with clean (`50.10d`, $p=0.371$) |
+| **Single vs Album Longevity Ratio** | **1.482x** | Singles average `58.13d` (median `25.0d`) vs album tracks `39.21d` (median `7.0d`, $p=1.00\times 10^{-6}$) |
+
 ## Project Structure
 
 ```text
@@ -23,14 +41,6 @@ Atlantic_Spain_Top50_Analytics/
 └── tests/
     └── test_pipeline.py            # Dataset integrity & lifecycle unit tests
 ```
-
-## Key Quantitative Findings
-
-- **Validated Dataset:** `27,750` rank-consistent rows across `555` daily snapshots (`50` songs/day; `50` duplicate snapshot rows on `2025-03-01` deduplicated; `583` raw song-artist pairs normalized to `575` unique tracks).
-- **Barbell Survival Profile:** Mean survival is `48.26` days (median `13.0` days); `41.22%` exit within 7 days and `51.48%` peak on Day 1, while `36.17%` survive `>= 30` days.
-- **Single vs. Album Disparity:** Singles average `58.13` days (median `25.0` days) vs `39.21` days (median `7.0` days) for album tracks (`1.482x` ratio; Mann–Whitney $p = 1.00 \times 10^{-6}$).
-- **Explicit vs. Clean Parity:** Explicit Content Lifecycle Score = `96.26` (`45.94` vs `50.10` mean days, $p = 0.371$).
-- **Playlist Churn:** Averages `3.44%` daily (`1.72` entries/day), peaking at `6.74%` in November 2025 and stabilizing at `2.00%–2.40%` during summer months.
 
 ## Quick Start
 
