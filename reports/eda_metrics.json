@@ -1,0 +1,658 @@
+{
+  "validation": {
+    "raw_rows": 27800,
+    "cleaned_rows": 27750,
+    "duplicate_snapshot_rows_removed": 50,
+    "observed_dates": 555,
+    "calendar_span_days": 559,
+    "missing_calendar_dates": [
+      "2025-03-14",
+      "2025-03-25",
+      "2025-07-11",
+      "2025-08-13"
+    ],
+    "all_observed_dates_have_50": true,
+    "raw_unique_songs": 583,
+    "normalized_unique_songs": 575,
+    "popularity_zero_rows": 106,
+    "album_type_transition_songs": 16,
+    "explicit_transition_songs": 5
+  },
+  "kpis": {
+    "total_songs": 575,
+    "total_snapshots": 555,
+    "avg_days_on_playlist": 48.26,
+    "median_days_on_playlist": 13.0,
+    "entry_to_peak_days_mean": 9.49,
+    "entry_to_peak_days_median": 0.0,
+    "playlist_churn_rate_pct": 3.44,
+    "avg_daily_entries": 1.72,
+    "avg_daily_rank_shift": 1.89,
+    "survival_30d_pct": 36.17,
+    "retention_stability_index": 66.41,
+    "explicit_lifecycle_score": 96.26,
+    "explicit_longevity_ratio": 0.917,
+    "explicit_avg_days": 45.94,
+    "clean_avg_days": 50.1,
+    "single_vs_album_longevity_ratio": 1.482,
+    "single_avg_days": 58.13,
+    "album_avg_days": 39.21,
+    "top25_dwell_pct": 50.0
+  },
+  "audit": {
+    "explicit_vs_clean": {
+      "explicit_song_count": 254,
+      "clean_song_count": 321,
+      "explicit_chart_share_pct": 41.93,
+      "explicit_mean_days": 45.94,
+      "clean_mean_days": 50.1,
+      "explicit_median_days": 13.0,
+      "clean_median_days": 13.0,
+      "explicit_mean_peak": 21.2,
+      "clean_mean_peak": 22.26,
+      "explicit_mean_pop": 71.67,
+      "clean_mean_pop": 71.61,
+      "mannwhitney_days": {
+        "u_stat": 39000.5,
+        "p_value": 0.37108710280904833
+      },
+      "mannwhitney_peak": {
+        "u_stat": 39340.0,
+        "p_value": 0.47069195040052614
+      }
+    },
+    "single_vs_album": {
+      "single_song_count": 275,
+      "album_song_count": 300,
+      "single_chart_share_pct": 57.69,
+      "single_mean_days": 58.13,
+      "album_mean_days": 39.21,
+      "single_median_days": 25.0,
+      "album_median_days": 7.0,
+      "single_mean_peak": 20.97,
+      "album_mean_peak": 22.55,
+      "mannwhitney_days": {
+        "u_stat": 50964.5,
+        "p_value": 1.0030877590049549e-06
+      }
+    },
+    "correlations": {
+      "duration_vs_longevity_spearman_r": 0.0906,
+      "duration_vs_longevity_p": 0.02990857385876476,
+      "total_tracks_vs_stability_spearman_r": -0.2435,
+      "total_tracks_vs_stability_p": 3.3255920551728527e-09,
+      "popularity_vs_position_spearman_r": -0.246,
+      "popularity_vs_position_p": 0.0
+    },
+    "market_freshness": {
+      "fresh_le30d_chart_share_pct": 31.39,
+      "mature_gt90d_chart_share_pct": 35.39,
+      "debut_at_peak_pct": 51.48,
+      "one_week_exit_pct": 41.22,
+      "re_entry_song_pct": 33.57
+    },
+    "duration_buckets": [
+      {
+        "duration_bucket": "<2.5 min",
+        "song_count": 71,
+        "mean_days": 36.59154929577465,
+        "median_days": 7.0,
+        "mean_peak": 23.901408450704224
+      },
+      {
+        "duration_bucket": "2.5-3.0 min",
+        "song_count": 159,
+        "mean_days": 48.18867924528302,
+        "median_days": 12.0,
+        "mean_peak": 23.150943396226417
+      },
+      {
+        "duration_bucket": "3.0-3.5 min",
+        "song_count": 163,
+        "mean_days": 54.12883435582822,
+        "median_days": 14.0,
+        "mean_peak": 20.742331288343557
+      },
+      {
+        "duration_bucket": "3.5-4.0 min",
+        "song_count": 105,
+        "mean_days": 51.352380952380955,
+        "median_days": 15.0,
+        "mean_peak": 20.238095238095237
+      },
+      {
+        "duration_bucket": ">4.0 min",
+        "song_count": 77,
+        "mean_days": 42.532467532467535,
+        "median_days": 12.0,
+        "mean_peak": 21.38961038961039
+      }
+    ],
+    "album_size_buckets": [
+      {
+        "track_bucket": "1 (Single)",
+        "song_count": 246,
+        "mean_days": 61.17479674796748,
+        "median_days": 26.5,
+        "mean_stability": 6.1989490448101,
+        "mean_peak": 20.296747967479675
+      },
+      {
+        "track_bucket": "2-5 (EP)",
+        "song_count": 21,
+        "mean_days": 39.333333333333336,
+        "median_days": 7.0,
+        "mean_stability": 4.080096764952747,
+        "mean_peak": 24.571428571428573
+      },
+      {
+        "track_bucket": "6-12 (Std Album)",
+        "song_count": 70,
+        "mean_days": 39.871428571428574,
+        "median_days": 12.0,
+        "mean_stability": 4.391751859714321,
+        "mean_peak": 24.6
+      },
+      {
+        "track_bucket": "13-20 (LP)",
+        "song_count": 196,
+        "mean_days": 36.44897959183673,
+        "median_days": 6.0,
+        "mean_stability": 4.2521175975972225,
+        "mean_peak": 22.71938775510204
+      },
+      {
+        "track_bucket": "21+ (Deluxe)",
+        "song_count": 42,
+        "mean_days": 46.19047619047619,
+        "median_days": 8.0,
+        "mean_stability": 4.422605427944652,
+        "mean_peak": 20.166666666666668
+      }
+    ],
+    "stage_summary": [
+      {
+        "lifecycle_stage": "New Entry",
+        "snapshot_rows": 2921,
+        "unique_songs": 575,
+        "mean_position": 27.29,
+        "mean_popularity": 73.14,
+        "explicit_pct": 42.86,
+        "single_pct": 53.2,
+        "share_pct": 10.53
+      },
+      {
+        "lifecycle_stage": "Growth Phase",
+        "snapshot_rows": 6720,
+        "unique_songs": 282,
+        "mean_position": 27.54,
+        "mean_popularity": 80.75,
+        "explicit_pct": 41.4,
+        "single_pct": 57.11,
+        "share_pct": 24.22
+      },
+      {
+        "lifecycle_stage": "Peak Phase",
+        "snapshot_rows": 5001,
+        "unique_songs": 117,
+        "mean_position": 5.56,
+        "mean_popularity": 86.03,
+        "explicit_pct": 42.43,
+        "single_pct": 64.87,
+        "share_pct": 18.02
+      },
+      {
+        "lifecycle_stage": "Mature Phase",
+        "snapshot_rows": 4281,
+        "unique_songs": 203,
+        "mean_position": 21.24,
+        "mean_popularity": 83.09,
+        "explicit_pct": 44.31,
+        "single_pct": 61.43,
+        "share_pct": 15.43
+      },
+      {
+        "lifecycle_stage": "Decline Phase",
+        "snapshot_rows": 8827,
+        "unique_songs": 336,
+        "mean_position": 36.72,
+        "mean_popularity": 81.19,
+        "explicit_pct": 40.59,
+        "single_pct": 53.73,
+        "share_pct": 31.81
+      }
+    ],
+    "monthly_churn": [
+      {
+        "year_month": "2024-05",
+        "observed_days": 13,
+        "total_entries": 20,
+        "total_exits": 20,
+        "avg_daily_entries": 1.54,
+        "avg_churn_pct": 3.08,
+        "avg_rank_shift": 1.46,
+        "explicit_share": 0.3,
+        "single_share": 0.6,
+        "unique_songs": 64,
+        "stability_index": 84.54
+      },
+      {
+        "year_month": "2024-06",
+        "observed_days": 30,
+        "total_entries": 36,
+        "total_exits": 36,
+        "avg_daily_entries": 1.2,
+        "avg_churn_pct": 2.4,
+        "avg_rank_shift": 1.42,
+        "explicit_share": 0.37,
+        "single_share": 0.64,
+        "unique_songs": 74,
+        "stability_index": 85.46
+      },
+      {
+        "year_month": "2024-07",
+        "observed_days": 31,
+        "total_entries": 31,
+        "total_exits": 31,
+        "avg_daily_entries": 1.0,
+        "avg_churn_pct": 2.0,
+        "avg_rank_shift": 1.37,
+        "explicit_share": 0.39,
+        "single_share": 0.64,
+        "unique_songs": 72,
+        "stability_index": 86.23
+      },
+      {
+        "year_month": "2024-08",
+        "observed_days": 31,
+        "total_entries": 33,
+        "total_exits": 33,
+        "avg_daily_entries": 1.06,
+        "avg_churn_pct": 2.13,
+        "avg_rank_shift": 1.85,
+        "explicit_share": 0.41,
+        "single_share": 0.65,
+        "unique_songs": 79,
+        "stability_index": 82.62
+      },
+      {
+        "year_month": "2024-09",
+        "observed_days": 30,
+        "total_entries": 40,
+        "total_exits": 40,
+        "avg_daily_entries": 1.33,
+        "avg_churn_pct": 2.67,
+        "avg_rank_shift": 1.64,
+        "explicit_share": 0.39,
+        "single_share": 0.63,
+        "unique_songs": 84,
+        "stability_index": 83.65
+      },
+      {
+        "year_month": "2024-10",
+        "observed_days": 31,
+        "total_entries": 59,
+        "total_exits": 59,
+        "avg_daily_entries": 1.9,
+        "avg_churn_pct": 3.81,
+        "avg_rank_shift": 2.55,
+        "explicit_share": 0.5,
+        "single_share": 0.54,
+        "unique_songs": 94,
+        "stability_index": 76.65
+      },
+      {
+        "year_month": "2024-11",
+        "observed_days": 30,
+        "total_entries": 45,
+        "total_exits": 45,
+        "avg_daily_entries": 1.5,
+        "avg_churn_pct": 3.0,
+        "avg_rank_shift": 1.73,
+        "explicit_share": 0.45,
+        "single_share": 0.52,
+        "unique_songs": 76,
+        "stability_index": 82.69
+      },
+      {
+        "year_month": "2024-12",
+        "observed_days": 31,
+        "total_entries": 67,
+        "total_exits": 67,
+        "avg_daily_entries": 2.16,
+        "avg_churn_pct": 4.32,
+        "avg_rank_shift": 2.15,
+        "explicit_share": 0.37,
+        "single_share": 0.48,
+        "unique_songs": 92,
+        "stability_index": 78.72
+      },
+      {
+        "year_month": "2025-01",
+        "observed_days": 31,
+        "total_entries": 63,
+        "total_exits": 63,
+        "avg_daily_entries": 2.03,
+        "avg_churn_pct": 4.06,
+        "avg_rank_shift": 2.07,
+        "explicit_share": 0.39,
+        "single_share": 0.49,
+        "unique_songs": 88,
+        "stability_index": 79.46
+      },
+      {
+        "year_month": "2025-02",
+        "observed_days": 28,
+        "total_entries": 27,
+        "total_exits": 27,
+        "avg_daily_entries": 0.96,
+        "avg_churn_pct": 1.93,
+        "avg_rank_shift": 1.63,
+        "explicit_share": 0.41,
+        "single_share": 0.6,
+        "unique_songs": 67,
+        "stability_index": 84.29
+      },
+      {
+        "year_month": "2025-03",
+        "observed_days": 29,
+        "total_entries": 52,
+        "total_exits": 52,
+        "avg_daily_entries": 1.79,
+        "avg_churn_pct": 3.59,
+        "avg_rank_shift": 1.98,
+        "explicit_share": 0.44,
+        "single_share": 0.63,
+        "unique_songs": 77,
+        "stability_index": 80.49
+      },
+      {
+        "year_month": "2025-04",
+        "observed_days": 30,
+        "total_entries": 80,
+        "total_exits": 80,
+        "avg_daily_entries": 2.67,
+        "avg_churn_pct": 5.33,
+        "avg_rank_shift": 2.26,
+        "explicit_share": 0.41,
+        "single_share": 0.61,
+        "unique_songs": 102,
+        "stability_index": 77.22
+      },
+      {
+        "year_month": "2025-05",
+        "observed_days": 31,
+        "total_entries": 53,
+        "total_exits": 53,
+        "avg_daily_entries": 1.71,
+        "avg_churn_pct": 3.42,
+        "avg_rank_shift": 1.97,
+        "explicit_share": 0.44,
+        "single_share": 0.58,
+        "unique_songs": 85,
+        "stability_index": 80.66
+      },
+      {
+        "year_month": "2025-06",
+        "observed_days": 30,
+        "total_entries": 57,
+        "total_exits": 57,
+        "avg_daily_entries": 1.9,
+        "avg_churn_pct": 3.8,
+        "avg_rank_shift": 1.5,
+        "explicit_share": 0.43,
+        "single_share": 0.54,
+        "unique_songs": 85,
+        "stability_index": 83.68
+      },
+      {
+        "year_month": "2025-07",
+        "observed_days": 30,
+        "total_entries": 47,
+        "total_exits": 47,
+        "avg_daily_entries": 1.57,
+        "avg_churn_pct": 3.13,
+        "avg_rank_shift": 1.59,
+        "explicit_share": 0.44,
+        "single_share": 0.62,
+        "unique_songs": 81,
+        "stability_index": 83.59
+      },
+      {
+        "year_month": "2025-08",
+        "observed_days": 30,
+        "total_entries": 57,
+        "total_exits": 57,
+        "avg_daily_entries": 1.9,
+        "avg_churn_pct": 3.8,
+        "avg_rank_shift": 1.46,
+        "explicit_share": 0.44,
+        "single_share": 0.57,
+        "unique_songs": 84,
+        "stability_index": 83.95
+      },
+      {
+        "year_month": "2025-09",
+        "observed_days": 30,
+        "total_entries": 45,
+        "total_exits": 45,
+        "avg_daily_entries": 1.5,
+        "avg_churn_pct": 3.0,
+        "avg_rank_shift": 1.81,
+        "explicit_share": 0.45,
+        "single_share": 0.56,
+        "unique_songs": 75,
+        "stability_index": 82.12
+      },
+      {
+        "year_month": "2025-10",
+        "observed_days": 31,
+        "total_entries": 50,
+        "total_exits": 50,
+        "avg_daily_entries": 1.61,
+        "avg_churn_pct": 3.23,
+        "avg_rank_shift": 2.15,
+        "explicit_share": 0.43,
+        "single_share": 0.59,
+        "unique_songs": 75,
+        "stability_index": 79.64
+      },
+      {
+        "year_month": "2025-11",
+        "observed_days": 27,
+        "total_entries": 91,
+        "total_exits": 91,
+        "avg_daily_entries": 3.37,
+        "avg_churn_pct": 6.74,
+        "avg_rank_shift": 3.13,
+        "explicit_share": 0.44,
+        "single_share": 0.48,
+        "unique_songs": 104,
+        "stability_index": 71.02
+      }
+    ],
+    "top_longest_songs": [
+      {
+        "song": "La Bachata",
+        "artist": "Manuel Turizo",
+        "observed_days": 538,
+        "peak_position": 11,
+        "time_to_peak_days": 228,
+        "album_type": "album",
+        "is_explicit": false,
+        "mean_popularity": 85.63382899628253
+      },
+      {
+        "song": "Columbia",
+        "artist": "Quevedo",
+        "observed_days": 463,
+        "peak_position": 1,
+        "time_to_peak_days": 1,
+        "album_type": "single",
+        "is_explicit": false,
+        "mean_popularity": 89.2829373650108
+      },
+      {
+        "song": "VAGABUNDO",
+        "artist": "Sebastian Yatra & Manuel Turizo & Be\u00e9le",
+        "observed_days": 385,
+        "peak_position": 3,
+        "time_to_peak_days": 17,
+        "album_type": "single",
+        "is_explicit": false,
+        "mean_popularity": 85.26233766233766
+      },
+      {
+        "song": "LA FALDA",
+        "artist": "Myke Towers",
+        "observed_days": 359,
+        "peak_position": 1,
+        "time_to_peak_days": 85,
+        "album_type": "album",
+        "is_explicit": true,
+        "mean_popularity": 87.29608938547486
+      },
+      {
+        "song": "LUNA",
+        "artist": "Feid",
+        "observed_days": 357,
+        "peak_position": 2,
+        "time_to_peak_days": 40,
+        "album_type": "album",
+        "is_explicit": false,
+        "mean_popularity": 91.18258426966293
+      },
+      {
+        "song": "QLONA",
+        "artist": "KAROL G",
+        "observed_days": 342,
+        "peak_position": 8,
+        "time_to_peak_days": 26,
+        "album_type": "album",
+        "is_explicit": true,
+        "mean_popularity": 89.99707602339181
+      },
+      {
+        "song": "Manos Rotas",
+        "artist": "DELLAFUENTE & Morad",
+        "observed_days": 329,
+        "peak_position": 1,
+        "time_to_peak_days": 11,
+        "album_type": "single",
+        "is_explicit": false,
+        "mean_popularity": 77.68085106382979
+      },
+      {
+        "song": "El Merengue",
+        "artist": "Marshmello",
+        "observed_days": 317,
+        "peak_position": 19,
+        "time_to_peak_days": 1,
+        "album_type": "album",
+        "is_explicit": false,
+        "mean_popularity": 77.79179810725552
+      },
+      {
+        "song": "POLARIS - Remix",
+        "artist": "Saiko & Feid & Quevedo",
+        "observed_days": 312,
+        "peak_position": 1,
+        "time_to_peak_days": 0,
+        "album_type": "single",
+        "is_explicit": true,
+        "mean_popularity": 84.77564102564102
+      },
+      {
+        "song": "LALA",
+        "artist": "Myke Towers",
+        "observed_days": 310,
+        "peak_position": 1,
+        "time_to_peak_days": 6,
+        "album_type": "album",
+        "is_explicit": true,
+        "mean_popularity": 93.45161290322581
+      }
+    ],
+    "top_artists": [
+      {
+        "canonical_artist": "Myke Towers",
+        "chart_appearances": 1229,
+        "unique_songs": 24,
+        "best_peak": 1,
+        "mean_position": 20.331163547599676
+      },
+      {
+        "canonical_artist": "Quevedo",
+        "chart_appearances": 1104,
+        "unique_songs": 24,
+        "best_peak": 1,
+        "mean_position": 24.66485507246377
+      },
+      {
+        "canonical_artist": "KAROL G",
+        "chart_appearances": 922,
+        "unique_songs": 9,
+        "best_peak": 1,
+        "mean_position": 26.22885032537961
+      },
+      {
+        "canonical_artist": "Bad Bunny",
+        "chart_appearances": 820,
+        "unique_songs": 22,
+        "best_peak": 1,
+        "mean_position": 20.67560975609756
+      },
+      {
+        "canonical_artist": "Mora",
+        "chart_appearances": 814,
+        "unique_songs": 19,
+        "best_peak": 1,
+        "mean_position": 24.266584766584767
+      },
+      {
+        "canonical_artist": "Saiko",
+        "chart_appearances": 712,
+        "unique_songs": 9,
+        "best_peak": 1,
+        "mean_position": 26.2373595505618
+      },
+      {
+        "canonical_artist": "Dei V",
+        "chart_appearances": 653,
+        "unique_songs": 6,
+        "best_peak": 5,
+        "mean_position": 25.485451761102603
+      },
+      {
+        "canonical_artist": "Feid",
+        "chart_appearances": 642,
+        "unique_songs": 18,
+        "best_peak": 2,
+        "mean_position": 21.77102803738318
+      },
+      {
+        "canonical_artist": "Rauw Alejandro",
+        "chart_appearances": 567,
+        "unique_songs": 19,
+        "best_peak": 1,
+        "mean_position": 22.483245149911816
+      },
+      {
+        "canonical_artist": "Manuel Turizo",
+        "chart_appearances": 542,
+        "unique_songs": 2,
+        "best_peak": 11,
+        "mean_position": 26.857933579335793
+      }
+    ]
+  },
+  "figures": [
+    "fig1_daily_churn_rotation.png",
+    "fig2_lifecycle_stage_distribution.png",
+    "fig3_song_lifecycle_trajectories.png",
+    "fig4_explicit_vs_clean_maturity.png",
+    "fig5_single_vs_album_longevity.png",
+    "fig6_duration_and_popularity_dynamics.png",
+    "fig7_monthly_rotation_volatility.png"
+  ]
+}
